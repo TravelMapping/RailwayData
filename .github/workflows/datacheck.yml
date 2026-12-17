@@ -1,4 +1,4 @@
-name: RailToo data check
+name: Railway data check
 
 on:
   push:
@@ -44,7 +44,7 @@ jobs:
       - name: Build siteupdate
         run: make -C DataProcessing/siteupdate/cplusplus -j2 siteupdate
 
-      - name: Run RailToo datacheck
+      - name: Run railway datacheck
         shell: bash
         run: |
           mkdir -p datacheck/logs/{users,nmpbyregion} datacheck/stats

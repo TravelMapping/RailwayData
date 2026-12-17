@@ -6,8 +6,6 @@ Please help us improve our data by reporting any problems you notice with the da
 
 In general, the project's data is in plain text files in two formats: CSV using semicolon separators, and WPT or "waypoint" files.  WPT files are required to contain only plain ASCII text.  Some CSV files can include non-ASCII characters, but should always use a UTF-8 encoding when such characters are used.
 
-The **RailToo data check** GitHub Actions workflow runs on pull requests and pushes to `master`, and can also be started manually. It uses Travel Mapping's C++ `siteupdate` with rail user lists. Fatal processing errors fail the check; non-fatal findings are reported in `logs/datacheck.log` inside the `datacheck-results` artifact.
-
 The project's data is organized herein as follows:
 
 Several CSV files at the top level are used to describe some project-wide information.
