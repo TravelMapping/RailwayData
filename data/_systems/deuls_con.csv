@@ -1,11 +1,12 @@
 systemName;route;banner;groupName;roots
 deuls;S1;;Leipzig;deusn.s01
-deuls;S2;;Leipzig (Dessau);deust.s02,deusn.s02
-deuls;S2;;Leipzig (Wittenberg);deust.s02wit,deusn.s02wit
+deuls;S2;;Leipzig;deust.s02,deusn.s02
 deuls;S3;;Mittledeutschland;deust.s03,deusn.s03
 deuls;S4;;Leipzig;deubb.s04fal,deusn.s04
-deuls;S5;;Mittledeutschland;deust.s05,deusn.s05,deuth.s05,deusn.s05zwi
-deuls;S5X;;Mittledeutschland;deust.s5x,deusn.s5x,deuth.s5x,deusn.s5xzwi
+deuls;S5;;Mittledeutschland (Zwickau);deust.s05,deusn.s05,deuth.s05,deusn.s05zwi
+deuls;S5;;Mittledeutschland (Glauchau);deust.s05gla,deusn.s05lei,deuth.s05gla,deusn.s05gla
+deuls;S5X;;Mittledeutschland (Plauen);deust.s5x,deusn.s5x,deuth.s5x,deusn.s5xpla
+deuls;S5X;;Mittledeutschland (Zwickau);deust.s5xzwi,deusn.s5xlei,deuth.s5xzwi,deusn.s5xzwi
 deuls;S6;;Leipzig;deusn.s06,deust.s06
 deuls;S7;;Halle;deust.s07
 deuls;S8;;Halle (Wittenberg);deust.s08hal,deusn.s08,deust.s08

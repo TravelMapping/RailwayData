@@ -6,7 +6,7 @@ Cri http://www.openstreetmap.org/?lat=50.815060&lon=12.392964
 +X53 http://www.openstreetmap.org/?lat=50.769929&lon=12.361920
 +SKIP_WerNord http://www.openstreetmap.org/?lat=50.743469&lon=12.371571
 Wer http://www.openstreetmap.org/?lat=50.725821&lon=12.367001
-+X35 http://www.openstreetmap.org/?lat=50.711527&lon=12.379081
++DIV_Wer http://www.openstreetmap.org/?lat=50.711527&lon=12.379081
 +SKIP_Ste http://www.openstreetmap.org/?lat=50.708954&lon=12.394102
 +SKIP_LicTan http://www.openstreetmap.org/?lat=50.699427&lon=12.420173
 +DIV_ZwiW http://www.openstreetmap.org/?lat=50.707690&lon=12.445707
