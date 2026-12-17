@@ -1,7 +1,7 @@
 OstSju http://www.openstreetmap.org/?lat=57.722585&lon=12.047501
 TinVag http://www.openstreetmap.org/?lat=57.724682&lon=12.041933
 KagTor http://www.openstreetmap.org/?lat=57.722790&lon=12.033044
-AttGat http://www.openstreetmap.org/?lat=57.719951&lon=12.028393
++SKIP_AttGat http://www.openstreetmap.org/?lat=57.719951&lon=12.028393
 MunTor http://www.openstreetmap.org/?lat=57.718484&lon=12.026167
 +DIV_Tor http://www.openstreetmap.org/?lat=57.717747&lon=12.024826
 Har http://www.openstreetmap.org/?lat=57.718151&lon=12.019681
@@ -10,13 +10,16 @@ RedPla http://www.openstreetmap.org/?lat=57.716366&lon=12.004795
 OlsMot http://www.openstreetmap.org/?lat=57.714622&lon=11.999050
 Svi http://www.openstreetmap.org/?lat=57.713210&lon=11.991515
 UllNor http://www.openstreetmap.org/?lat=57.708130&lon=11.986232
-+DIV_Fol http://www.openstreetmap.org/?lat=57.707417&lon=11.984695
++DIV_UllN http://www.openstreetmap.org/?lat=57.707810&lon=11.985855
++DIV_UllW http://www.openstreetmap.org/?lat=57.707645&lon=11.983369
 +DIV_Aka http://www.openstreetmap.org/?lat=57.707645&lon=11.977203
 CenSta http://www.openstreetmap.org/?lat=57.707619&lon=11.973341
 +DIV_Cen http://www.openstreetmap.org/?lat=57.707588&lon=11.971946
 BruPar http://www.openstreetmap.org/?lat=57.706470&lon=11.968186
 +DIV_Kam http://www.openstreetmap.org/?lat=57.705613&lon=11.962961
++X678811 http://www.openstreetmap.org/?lat=57.706246&lon=11.958790
 Ste http://www.openstreetmap.org/?lat=57.705774&lon=11.957682
++X330173 http://www.openstreetmap.org/?lat=57.700384&lon=11.953774
 JarnTor http://www.openstreetmap.org/?lat=57.700064&lon=11.952693
 PriGat http://www.openstreetmap.org/?lat=57.696647&lon=11.951320
 OliGat http://www.openstreetmap.org/?lat=57.692016&lon=11.952701

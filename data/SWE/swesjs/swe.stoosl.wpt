@@ -15,7 +15,11 @@ StoCen http://www.openstreetmap.org/?lat=59.331028&lon=18.057704
 +SKIP_ArsBerg http://www.openstreetmap.org/?lat=59.299754&lon=18.028929
 +SKIP_Alv http://www.openstreetmap.org/?lat=59.278566&lon=18.010969
 +DIV_4243 http://www.openstreetmap.org/?lat=59.276483&lon=18.007193
++X390023 http://www.openstreetmap.org/?lat=59.272624&lon=18.001365
++X024843 http://www.openstreetmap.org/?lat=59.268234&lon=17.996892
++X108794 http://www.openstreetmap.org/?lat=59.260757&lon=17.998694
 +SKIP_Stu http://www.openstreetmap.org/?lat=59.254156&lon=17.996721
++X109022 http://www.openstreetmap.org/?lat=59.242872&lon=17.988248
 +SKIP_Hud http://www.openstreetmap.org/?lat=59.236232&lon=17.978697
 +SKIP_Fle http://www.openstreetmap.org/?lat=59.218590&lon=17.946596
 +DIV_GroE http://www.openstreetmap.org/?lat=59.213988&lon=17.938807

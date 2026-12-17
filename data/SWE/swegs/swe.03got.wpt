@@ -1,9 +1,15 @@
 MarGat http://www.openstreetmap.org/?lat=57.674449&lon=11.935838
 +DIV_Mar http://www.openstreetmap.org/?lat=57.674406&lon=11.934272
++X422581 http://www.openstreetmap.org/?lat=57.675795&lon=11.933828
 BokGat http://www.openstreetmap.org/?lat=57.677214&lon=11.932727
++X284455 http://www.openstreetmap.org/?lat=57.678209&lon=11.931827
++X284424 http://www.openstreetmap.org/?lat=57.679274&lon=11.932053
 HogGat http://www.openstreetmap.org/?lat=57.680248&lon=11.930179
 KliVag http://www.openstreetmap.org/?lat=57.682399&lon=11.928054
-GodGat http://www.openstreetmap.org/?lat=57.685072&lon=11.925501
+GodGat http://www.openstreetmap.org/?lat=57.684631&lon=11.925828
++DIV_God http://www.openstreetmap.org/?lat=57.685258&lon=11.925148
++X067040 http://www.openstreetmap.org/?lat=57.686921&lon=11.921779
++X327754 http://www.openstreetmap.org/?lat=57.686938&lon=11.921096
 MarPlan http://www.openstreetmap.org/?lat=57.686612&lon=11.920517
 +DIV_Alv http://www.openstreetmap.org/?lat=57.685895&lon=11.919187
 OstGat http://www.openstreetmap.org/?lat=57.687730&lon=11.915362
@@ -25,7 +31,8 @@ BruPar http://www.openstreetmap.org/?lat=57.706470&lon=11.968186
 +DIV_Cen http://www.openstreetmap.org/?lat=57.707588&lon=11.971946
 CenSta http://www.openstreetmap.org/?lat=57.707619&lon=11.973341
 +DIV_Aka http://www.openstreetmap.org/?lat=57.707645&lon=11.977203
-+DIV_Fol http://www.openstreetmap.org/?lat=57.707417&lon=11.984695
++DIV_UllW http://www.openstreetmap.org/?lat=57.707645&lon=11.983369
++DIV_UllN http://www.openstreetmap.org/?lat=57.707810&lon=11.985855
 UllNor http://www.openstreetmap.org/?lat=57.708130&lon=11.986232
 Svi http://www.openstreetmap.org/?lat=57.713210&lon=11.991515
 OlsMot http://www.openstreetmap.org/?lat=57.714622&lon=11.999050
@@ -34,5 +41,5 @@ StoGat http://www.openstreetmap.org/?lat=57.717077&lon=12.013829
 Har http://www.openstreetmap.org/?lat=57.718151&lon=12.019681
 +DIV_Tor http://www.openstreetmap.org/?lat=57.717747&lon=12.024826
 SolGat http://www.openstreetmap.org/?lat=57.716399&lon=12.025086
-SanGat http://www.openstreetmap.org/?lat=57.713468&lon=12.024115
++SKIP_SanGat http://www.openstreetmap.org/?lat=57.713468&lon=12.024115
 VirGat http://www.openstreetmap.org/?lat=57.711001&lon=12.023520
