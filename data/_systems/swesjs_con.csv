@@ -1,4 +1,7 @@
 systemName;route;banner;groupName;roots
 swesjs;GotCop;;Gothenburg - Copenhagen;swe.gotcop,dnk.gotcop
+swesjs;StoDuv;;Stockholm - Duved;swe.stoduv
 swesjs;StoGot;;Stockholm - Gothenburg;swe.stogot
+swesjs;StoMal;;Stockholm - Malmö;swe.stomal
 swesjs;StoOsl;;Stockholm - Oslo;swe.stoosl,nor.stoosl
+swesjs;StoUme;;Stockholm - Umeå;swe.stoume
