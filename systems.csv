@@ -128,6 +128,7 @@ chelm;CHE;Métro de Lausanne;TMblue;3;preview
 chebet;CHE;Strassenbahn Bern / Tramway de Berne;TMred;4;preview
 chebst;CHE;Basler Tramlinien / Tramway de Bâle;TMred;4;preview
 cheget;CHE;Tramway de Genève;TMred;4;preview
+chelt;CHE;Tramway de Lausanne;TMred;4;preview
 chezht;CHE;Strassenbahn Zürich;TMred;4;preview
 chlefer;CHL;Empresa de los Ferrocarriles del Estado (regional);TMpurple;1;preview
 chlefep;CHL;Empresa de los Ferrocarriles del Estado (provincial);TMpurple;1;preview
@@ -253,6 +254,7 @@ deurns;DEU;S-Bahn Rhein-Neckar;TMgreen;2;preview
 deuros;DEU;S-Bahn Rostock;TMgreen;2;preview
 deurrs;DEU;S-Bahn Rhein-Ruhr;TMgreen;2;preview
 deuss;DEU;S-Bahn Stuttgart;TMgreen;2;preview
+deussb;DEU;S-Bahn Saar;TMgreen;2;preview
 deuulrs;DEU;Regio-S-Bahn Donau-Iller;TMgreen;2;preview
 deubu;DEU;U-Bahn Berlin;TMblue;3;preview
 deuhhu;DEU;U-Bahn Hamburg;TMblue;3;preview
@@ -417,9 +419,9 @@ frast;FRA;Strasbourg Tramway;TMred;4;preview
 fratot;FRA;Tours Tramway;TMred;4;preview
 fratt;FRA;Toulouse Tramway;TMred;4;preview
 fravt;FRA;Valenciennes Tramway;TMred;4;preview
-gbnsx;GBR;(Great British Railways) Stansted Express;TMpurple;1;preview
-gbngx;GBR;(Great British Railways) Gatwick Express;TMpurple;1;preview
-gbngr;GBR;(National Rail) London North Eastern Railway;TMpurple;1;preview
+gbngr;GBR;Great British Railways | LNER;TMpurple;1;preview
+gbnsx;GBR;Great British Railways | Stansted Express;TMpurple;1;preview
+gbngx;GBR;Great British Railways | Gatwick Express;TMpurple;1;preview
 gbnxc;GBR;(National Rail) CrossCountry;TMpurple;1;preview
 gbnvt;GBR;(National Rail) Avanti West Coast;TMpurple;1;preview
 gbncs;GBR;(National Rail) Caledonian Sleeper;TMpurple;1;preview
@@ -427,19 +429,19 @@ gbngc;GBR;(National Rail (OA)) Great Central;TMpurple;1;preview
 gbnht;GBR;(National Rail (OA)) Hull Trains;TMpurple;1;preview
 gbnhx;GBR;(National Rail (OA)) Heathrow Express;TMpurple;1;preview
 gbnld;GBR;(National Rail (OA)) Lumo;TMpurple;1;preview
-gbncc;GBR;(Great British Railways) c2c;TMgreen;2;preview
-gbnch;GBR;(Great British Railways) Chiltern Railways;TMgreen;2;preview
-gbnle;GBR;(Great British Railways) Greater Anglia;TMgreen;2;preview
-gbngn;GBR;(Great British Railways) Great Northern;TMgreen;2;preview
-gbngw;GBR;(Great British Railways) Great Western Railway;TMgreen;2;preview
-gbnln;GBR;(Great British Railways) London Northwestern Railway;TMgreen;2;preview
-gbnse;GBR;(Great British Railways) Southeastern;TMgreen;2;preview
-gbnsn;GBR;(Great British Railways) Southern;TMgreen;2;preview
-gbnsw;GBR;(Great British Railways) South Western Railway;TMgreen;2;preview
-gbntl;GBR;(Great British Railways) Thameslink;TMdarkgreen;2;preview
-gbnwm;GBR;(Great British Railways) West Midlands Railway;TMgreen;2;preview
+gbncc;GBR;Great British Railways | Anglia (c2c);TMgreen;2;preview
+gbnle;GBR;Great British Railways | Anglia (Greater Anglia);TMgreen;2;preview
+gbnch;GBR;Great British Railways | Chiltern;TMgreen;2;preview
+gbngn;GBR;Great British Railways | Great Northern;TMgreen;2;preview
+gbngw;GBR;Great British Railways | Great Western Railway;TMgreen;2;preview
+gbnln;GBR;Great British Railways | London Northwestern Railway;TMgreen;2;preview
+gbnnr;GBR;Great British Railways | Northern;TMgreen;2;preview
+gbnse;GBR;Great British Railways | Southeastern;TMgreen;2;preview
+gbnsn;GBR;Great British Railways | Southern;TMgreen;2;preview
+gbnsw;GBR;Great British Railways | South Western Railway;TMgreen;2;preview
+gbntl;GBR;Great British Railways | Thameslink;TMdarkgreen;2;preview
+gbnwm;GBR;Great British Railways | West Midlands Railway;TMgreen;2;preview
 gbnem;GBR;(National Rail) East Midlands Railway;TMgreen;2;preview
-gbnnr;GBR;(National Rail) Northern;TMgreen;2;preview
 gbntp;GBR;(National Rail) TransPennine Express;TMgreen;2;preview
 gbnaw;GBR;Transport for Wales Rail;TMdarkgreen;2;preview
 gbnlo;GBR;London Overground;TMdarkgreen;2;preview

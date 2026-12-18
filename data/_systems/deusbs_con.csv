@@ -1,0 +1,12 @@
+systemName;route;banner;groupName;roots
+deusbs;S10;;Saartal-Bahn;deurp.s10,deusl.s10
+deusbs;S11;;;deusl.s11
+deusbs;S12;;;deusl.s12,deurp.s12
+deusbs;S13;;Bliestal-Bahn;deusl.s13
+deusbs;S14;;Bliestal-Bahn;deurp.s14,deusl.s14
+deusbs;S15;;Bliestal-Bahn;deusl.s15
+deusbs;S16;;;deusl.s16
+deusbs;S17;;;deusl.s17
+deusbs;S18;;Fischbach-Illtal-Bahn;deusl.s18
+deusbs;S19;;;deusl.s19
+deusbs;S20;;Niedtal-Bahn;deusl.s20

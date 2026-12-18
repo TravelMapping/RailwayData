@@ -13,32 +13,33 @@ GBR will be formally created about 12 months after legislation (published 2025-1
 		Govia Thameslink Railway (TL,SN,GX,GN)	31 May 2026 <- moved from NR to GBR
 		Chiltern Railways        (CH)   	20 Sep 2026 <- moved from NR to GBR
 		Great Western Railway    (GW)   	13 Dec 2026 <- moved from NR to GBR
+		London North Eastern Railway (GR)	already Dft <- moved from NR to GBR
+		Northern Trains          (NT)   	already Dft <- moved from NR to GBR
+		TransPennine Express     (TP)   	already Dft
 		Avanti West Coast        (VT)   	07 Mar 2027
 		East Midlands Railway    (EM)   	30 May 2027
 		CrossCountry             (XC)   	15 Oct 2027 (contract end date)
-		London North Eastern Railway (GR)	already Dft
-		Northern Trains          (NT)   	already Dft
-		TransPennine Express     (TP)   	already Dft
 
-	GBR Integrated Business Units (and subbrands)	FOI Request	https://www.whatdotheyknow.com/request/great_british_railways_regional/response/3517235/attach/html/3/FOI%2000074259%20Response.pdf.html
-		Great British Railways | Anglia			trains with livery exist; public-facing transition started, taking over LE and CC
-		Great British Railways | Chiltern		a train with the livery exists
-		Great British Railways | Cross Country	(tbc)	list behind paywall described as '11 + Cross Country' (FOI list has 18+XC)
-		Great British Railways | East Midlands	(tbc)
-		Great British Railways | Gatwick Express
-		Great British Railways | Great Northern
-		Great British Railways | Great Western		a train with the livery exists
-		Great British Railways | Island Line
-		Great British Railways | LNER
-		Great British Railways | Northern
-		Great British Railways | One West Coast		according to Rail Magazine - a merger of LN and VT
-		Great British Railways | South Eastern		a train with the livery exists (also has Bayeux Tapestry decal, and is the first named GBR train: King Harold II)
-		Great British Railways | South Western		a train with the livery exists
-		Great British Railways | Southern		a train with the livery exists
-		Great British Railways | Stansted Express	confirmed as a separate subbrand in Anglia launch Press Release, taking over SX
-		Great British Railways | Thameslink
-		Great British Railways | TransPennine Express
-		Great British Railways | West Midlands		MD appointed for that IBU
+	GBR Integrated Business Units (and subbrands)	https://www.nationalrail.co.uk/gbr/train-companies/
+		GBR Anglia			trains with livery exist; public-facing transition started, taking over LE and CC
+		GBR Chiltern			a train with the livery exists
+		GBR Cross Country	(tbc)	list behind paywall described as '11 + Cross Country' (FOI list has 18+XC)
+		GBR East Midlands	(tbc)
+		GBR Gatwick Express		a train with the livery exists
+		GBR Great Northern		a train with the livery exists
+		GBR Great Western		a train with the livery exists
+		GBR Island Line			a train with the livery exists
+		GBR LNER			a train with the livery exists
+		GBR London Northwestern		a train with the livery exists
+		GBR Northern			a train with the livery exists (also Bee Network)
+		GBR One West Coast	(TBC)	according to Rail Magazine - a merger of LN and VT
+		GBR South Eastern		a train with the livery exists (also has Bayeux Tapestry decal, and is the first named GBR train: King Harold II)
+		GBR South Western		a train with the livery exists
+		GBR Southern			a train with the livery exists
+		GBR Stansted Express		confirmed as a separate subbrand in Anglia launch Press Release, taking over SX
+		GBR Thameslink			a train with the livery exists
+		GBR TransPennine Express
+		GBR West Midlands		MD appointed for that IBU
 	
 	Other operators
 		Elizabeth Line 		(XR)	regionally managed (Transport for London)	operating contract began 2025-05-25 and ends 2032-05-25 or 2034-05-25
@@ -87,7 +88,6 @@ National Rail
 	Birmingham Curzon Street	High Speed 2    	     ??
 
 Metro / Light Rail
-	Bute Town        	   	South Wales Metro	   Dec-2026	platform 2 only, 1 train per week, in one direction!
 	Great Bridge    		WM Metro Dudley 	       2027
 	Horseley Road   		WM Metro Dudley 	       2027
 	Dudley Port     		WM Metro Dudley 	       2027
@@ -111,38 +111,6 @@ Metro / Light Rail
 ---------------------------------------------
 
 OPERATIONS
-
-Dec 2026 Timetable change
-	AW	West Wales Line extended every two hours to Bristol Temple Meads (done)
-	Anglia	
-	CH	through Stratford services restored at very low frequencies	(no TM change)
-	CS	
-	EM	
-	GC	
-	GN	add 2tph Hertford North - Moorgate	(no TM change)
-	GR	
-	GW	
-	GX	add 2tph Victoria - Gatwick	(no TM change)
-	HT	
-	HX	
-	LD	
-	LN	via Stoke service extends to Birmingham
-	LO	add 2tph Highbury & Islington - Crystal Palace? peak-only?	(no TM change whatever)
-	ME	
-	NR	
-	SE	doubling of Charing Cross - Bexleyheath - Dartford, Victoria - Orpington, Sittingbourne - Sheerness	(no TM changes?)
-	SN	
-	SR	
-	SW	
-	SX	
-	TL	Luton-Rainham -> Kentish Town-Rainham	(done)
-	TL	St Albans->Mitcham->Sutton -> Luton->Mitcham->Sutton; Sutton->Wimbledon->St Albans -> Sutton->Wimbledon->Luton	(done)
-	TP	
-	VT	
-	XC	more glasgow services (enough to justify extension?) from Spring
-	XR	
-	WM
-
 May 2027 Timetable change
 	AW	
 	Anglia	
@@ -152,12 +120,12 @@ May 2027 Timetable change
 	GC	
 	GN	
 	GR	
-	GW	
+	GW	return of through services to Bedwyn replacing Newbury fasts and Bedwyn shuttles. Hungerford calls removed from semi-fast Exeter?
 	GX	
 	HT	
 	HX	
 	LD	
-	LN	via Stoke service extends to Manchester Airport. Salop service skips new stops, with Wolves-Walsall service instead
+	LN	via Stoke service extends to Manchester Airport. Liverpool - Birmingham service additional call at Dudley Port
 	LO	
 	ME	
 	NR	
@@ -171,5 +139,5 @@ May 2027 Timetable change
 	TP	
 	VT	move Nuneaton call from E to D
 	XC	
-	XR	
-	WM
+	XR	28tph peak service
+	WM	The Shrewsbury - Birmingham stopping LNWR will operate via Smethwick Galton Bridge. Wolves - Walsall service added

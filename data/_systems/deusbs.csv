@@ -1,0 +1,15 @@
+systemName;region;route;banner;abbrev;city;root;altRouteNames
+deusbs;DEU-RP;S10;;;Saartal-Bahn;deurp.s10;RB71
+deusbs;DEU-SL;S10;;;Saartal-Bahn;deusl.s10;RB71
+deusbs;DEU-SL;S11;;;;deusl.s11;RB70
+deusbs;DEU-SL;S12;;;;deusl.s12;
+deusbs;DEU-RP;S12;;;;deurp.s12;RB70
+deusbs;DEU-SL;S13;;;Bliestal-Bahn;deusl.s13;
+deusbs;DEU-RP;S14;;;Bliestal-Bahn;deurp.s14;RB73
+deusbs;DEU-SL;S14;;;Bliestal-Bahn;deusl.s14;RB73
+deusbs;DEU-SL;S15;;;;deusl.s15;
+deusbs;DEU-SL;S16;;;;deusl.s16;
+deusbs;DEU-SL;S17;;;;deusl.s17;RB74
+deusbs;DEU-SL;S18;;;Fischbach-Illtal-Bahn;deusl.s18;RB72
+deusbs;DEU-SL;S19;;;;deusl.s19;RB76
+deusbs;DEU-SL;S20;;;Niedtal-Bahn;deusl.s20;RB77
