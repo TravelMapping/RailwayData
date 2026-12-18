@@ -1,0 +1,74 @@
+name: Railway data check
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  datacheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out railway data
+        uses: actions/checkout@v7
+        with:
+          path: RailwayData
+          persist-credentials: false
+
+      - name: Check out DataProcessing
+        uses: actions/checkout@v7
+        with:
+          repository: TravelMapping/DataProcessing
+          ref: 92db014f52f9e6021aba5f697cc98d9daa924e0f
+          path: DataProcessing
+          persist-credentials: false
+
+      - name: Check out UserData
+        uses: actions/checkout@v7
+        with:
+          repository: TravelMapping/UserData
+          ref: bd13005f840abab698f812e9e501f4a450c67472
+          path: UserData
+          persist-credentials: false
+
+      - name: Build siteupdate
+        run: make -C DataProcessing/siteupdate/cplusplus -j2 siteupdate
+
+      - name: Run railway datacheck
+        shell: bash
+        run: |
+          mkdir -p datacheck/logs/{users,nmpbyregion} datacheck/stats
+          {
+            for repo in RailwayData DataProcessing UserData; do
+              printf '%s @ ' "$repo"
+              git -C "$repo" rev-parse HEAD
+            done
+            DataProcessing/siteupdate/cplusplus/siteupdate \
+              -e -k -t 2 \
+              -w RailwayData \
+              -u UserData/rlist_files -x .rlist \
+              -l datacheck/logs \
+              -c datacheck/stats
+          } 2>&1 | tee datacheck/console.log
+          if ! grep -Fxq '!!! DATA CHECK SUCCESSFUL !!!' datacheck/console.log; then
+            echo '::error::Siteupdate did not report datacheck success.'
+            exit 1
+          fi
+
+      - name: Upload datacheck results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: datacheck-results
+          path: datacheck/
+          retention-days: 14
