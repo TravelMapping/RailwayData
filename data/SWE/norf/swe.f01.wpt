@@ -231,8 +231,10 @@ Bal http://www.openstreetmap.org/?lat=59.568778&lon=17.532978
 +SKIP_Sun http://www.openstreetmap.org/?lat=59.360706&lon=17.971948
 +X262080 http://www.openstreetmap.org/?lat=59.355520&lon=17.985649
 +DIV_404142 http://www.openstreetmap.org/?lat=59.353354&lon=18.014746
++X260787 http://www.openstreetmap.org/?lat=59.348065&lon=18.018877
 +DIV_CenN http://www.openstreetmap.org/?lat=59.346003&lon=18.021011
 +DIV_Vart http://www.openstreetmap.org/?lat=59.341097&lon=18.026567
-+X807625 http://www.openstreetmap.org/?lat=59.338905&lon=18.031071
-+X981571 http://www.openstreetmap.org/?lat=59.335666&lon=18.048561
++X185225 http://www.openstreetmap.org/?lat=59.339862&lon=18.029186
++X927258 http://www.openstreetmap.org/?lat=59.337932&lon=18.034996
++X970801 http://www.openstreetmap.org/?lat=59.335404&lon=18.049871
 StoCen http://www.openstreetmap.org/?lat=59.331028&lon=18.057704
