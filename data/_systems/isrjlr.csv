@@ -1,3 +1,4 @@
 systemName;region;route;banner;abbrev;city;root;altRouteNames
 isrjlr;ISR;L1;;;Red Line (Jerusalem);isr.l01;
 isrjlr;ISR;L3;;;Green Line (Jerusalem);isr.l03;
+isrjlr;ISR;L4;;;Green Line (Jerusalem);isr.l04;
