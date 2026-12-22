@@ -42,7 +42,16 @@ jobs:
           persist-credentials: false
 
       - name: Build siteupdate
-        run: make -C DataProcessing/siteupdate/cplusplus -j2 siteupdate
+        shell: bash
+        run: |
+          mkdir -p datacheck
+          {
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends libfmt-dev
+            # Supply standard headers omitted by the pinned siteupdate source.
+            make -C DataProcessing/siteupdate/cplusplus -j2 siteupdate \
+              CXX='clang++ -include string -include cstdint'
+          } 2>&1 | tee datacheck/build.log
 
       - name: Run railway datacheck
         shell: bash
