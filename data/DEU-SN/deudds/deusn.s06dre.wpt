@@ -23,6 +23,6 @@ DreKem http://www.openstreetmap.org/?lat=51.073045&lon=13.668762
 DreCot http://www.openstreetmap.org/?lat=51.062143&lon=13.683364
 DreFri http://www.openstreetmap.org/?lat=51.056030&lon=13.708019
 +DIV_DreMit http://www.openstreetmap.org/?lat=51.052160&lon=13.720315
-+SKIP_DreMit http://www.openstreetmap.org/?lat=51.055737&lon=13.723716
-+DIV_DreNeuS http://www.openstreetmap.org/?lat=51.064098&lon=13.737738
-DreNeuSta http://www.openstreetmap.org/?lat=51.065845&lon=13.740549
++SKIP_DreFreiBerStr http://www.openstreetmap.org/?lat=51.048133&lon=13.719649
++DIV_DreHbf http://www.openstreetmap.org/?lat=51.045469&lon=13.721066
+DreHbf http://www.openstreetmap.org/?lat=51.039906&lon=13.733071
